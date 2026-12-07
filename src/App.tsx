@@ -141,12 +141,16 @@ export function App() {
             label="WHO AM I"
             headline={
               <>
-                I build <MarkerHighlight>intelligent systems</MarkerHighlight>
+                I engineer
                 <br />
-                and AI-powered experiences.
+                <MarkerHighlight>intelligent AI systems</MarkerHighlight>
+                <br />
+                and Generative AI
+                <br />
+                experiences.
               </>
             }
-            description="I'm Anugrah, an AI & Machine Learning engineer focused on Generative AI, intelligent applications, and full-stack development. I enjoy turning complex technical ideas into practical systems."
+            description="I'm Anugrah, an AI Engineer focused on building intelligent applications using Machine Learning, Generative AI, and Large Language Models. I work with Python, TensorFlow, Scikit-learn, LangChain, Hugging Face, and vector databases to develop AI-powered solutions, including RAG pipelines and LLM-based applications. I also leverage React, TypeScript, FastAPI, and databases to build and integrate end-to-end AI products."
             primaryAction={{ label: 'Explore My Work', href: '#work' }}
             secondaryAction={{ label: 'More About Me', href: '#about' }}
             status={PROFILE.availability}

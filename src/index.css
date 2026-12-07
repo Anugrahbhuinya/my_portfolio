@@ -89,9 +89,18 @@
 }
 
 /* Mobile safeguards for Henry hero without altering desktop/tablet design */
+.nb-root .nb-paper {
+  height: auto;
+  min-height: 100dvh;
+}
+
 .nb-root .nb-body > div {
   min-width: 0;
   max-width: 100%;
+}
+
+.nb-root .nb-title {
+  font-size: clamp(1.85rem, 0.5rem + 2.85vw, 3.85rem);
 }
 
 @media (max-width: 639px) {
@@ -109,7 +118,7 @@
   }
 
   .nb-root .nb-title {
-    font-size: clamp(1.55rem, 6.8vw, 1.95rem);
+    font-size: clamp(1.32rem, 5.9vw, 1.95rem);
     overflow-wrap: break-word;
   }
 
