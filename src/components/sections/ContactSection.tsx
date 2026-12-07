@@ -46,7 +46,7 @@ export function ContactSection() {
           </div>
 
           <div className="mt-8 grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
-            <div>
+            <div className="min-w-0">
               <h2
                 id="contact-heading"
                 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#1f1b16] leading-[1.14]"
@@ -88,7 +88,7 @@ export function ContactSection() {
               </div>
             </div>
 
-            <dl className="space-y-4 border-t border-[#cbc1b2]/70 pt-6 text-sm lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+            <dl className="min-w-0 space-y-4 border-t border-[#cbc1b2]/70 pt-6 text-sm lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
               <div>
                 <dt className="text-xs uppercase tracking-[0.08em] text-[#a27b54]">
                   Email
@@ -96,7 +96,7 @@ export function ContactSection() {
                 <dd className="mt-1">
                   <a
                     href={`mailto:${PROFILE.email}`}
-                    className="font-bold text-[#1f1b16] underline decoration-[#cbc1b2] underline-offset-4 hover:decoration-[#1f1b16]"
+                    className="break-all font-bold text-[#1f1b16] underline decoration-[#cbc1b2] underline-offset-4 hover:decoration-[#1f1b16] focus-visible:outline focus-visible:outline-[1.5px] focus-visible:outline-offset-2 focus-visible:outline-[#1f1b16] sm:break-normal"
                   >
                     {PROFILE.email}
                   </a>
@@ -112,7 +112,7 @@ export function ContactSection() {
                     href={PROFILE.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 font-bold text-[#1f1b16] underline decoration-[#cbc1b2] underline-offset-4 hover:decoration-[#1f1b16]"
+                    className="inline-flex items-center gap-1 font-bold text-[#1f1b16] underline decoration-[#cbc1b2] underline-offset-4 hover:decoration-[#1f1b16] focus-visible:outline focus-visible:outline-[1.5px] focus-visible:outline-offset-2 focus-visible:outline-[#1f1b16]"
                   >
                     {PROFILE.githubHandle}
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
@@ -123,7 +123,7 @@ export function ContactSection() {
               <div className="flex flex-wrap gap-x-8 gap-y-3 pt-1 text-[#4b433a]">
                 <a
                   href={`tel:${PROFILE.phone.replace(/\s+/g, '')}`}
-                  className="flex items-center gap-2 hover:text-[#1f1b16] hover:underline underline-offset-4"
+                  className="flex items-center gap-2 hover:text-[#1f1b16] hover:underline underline-offset-4 focus-visible:outline focus-visible:outline-[1.5px] focus-visible:outline-offset-2 focus-visible:outline-[#1f1b16]"
                 >
                   <Phone className="h-3.5 w-3.5 text-[#a27b54]" aria-hidden />
                   <span>{PROFILE.phone}</span>
@@ -143,7 +143,7 @@ export function ContactSection() {
           </p>
           <a
             href="#me"
-            className="inline-flex items-center gap-1.5 font-bold text-[#1f1b16] hover:underline underline-offset-4"
+            className="inline-flex items-center gap-1.5 font-bold text-[#1f1b16] hover:underline underline-offset-4 focus-visible:outline focus-visible:outline-[1.5px] focus-visible:outline-offset-2 focus-visible:outline-[#1f1b16]"
           >
             Back to Top [M]
             <ArrowUp className="h-3.5 w-3.5" aria-hidden />

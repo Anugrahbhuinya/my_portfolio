@@ -53,7 +53,7 @@ export function WorkSection() {
                 delay: idx * 0.08,
                 ease: EASE_OUT,
               }}
-              className="group relative rounded-[3px] border border-[#1f1b16]/15 bg-[#faf6ee] p-6 sm:p-8 shadow-[0_12px_28px_-22px_rgba(60,40,20,0.4)] transition-transform duration-200 hover:-translate-y-0.5"
+              className="group relative min-w-0 rounded-[3px] border border-[#1f1b16]/15 bg-[#faf6ee] p-5 sm:p-8 shadow-[0_12px_28px_-22px_rgba(60,40,20,0.4)] transition-transform duration-200 hover:-translate-y-0.5"
             >
               <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#cbc1b2]/70 pb-5">
                 <div className="space-y-2">

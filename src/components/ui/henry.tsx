@@ -1835,8 +1835,7 @@ export function Henry({
         className={cn('nb-root font-nb-mono text-nb-ink w-full antialiased', className)}
       >
         <style>{HENRY_CSS}</style>
-        <main>
-          <MotionConfig reducedMotion={reducedMotion === undefined ? 'user' : reducedMotion ? 'always' : 'never'}>
+        <MotionConfig reducedMotion={reducedMotion === undefined ? 'user' : reducedMotion ? 'always' : 'never'}>
             <LazyMotion features={domMax}>
               <section
                 id='me'
@@ -1874,7 +1873,6 @@ export function Henry({
               </section>
             </LazyMotion>
           </MotionConfig>
-        </main>
       </div>
     </HenryContext.Provider>
   )

@@ -120,33 +120,40 @@ export function App() {
   }, [])
 
   return (
-    <>
-      <Henry
-        greeting="Hi, I'm Anugrah."
-        label="WHO AM I"
-        headline={
-          <>
-            I build <MarkerHighlight>intelligent systems</MarkerHighlight>
-            <br />
-            and AI-powered experiences.
-          </>
-        }
-        description="I'm Anugrah, an AI & Machine Learning engineer focused on Generative AI, intelligent applications, and full-stack development. I enjoy turning complex technical ideas into practical systems."
-        primaryAction={{ label: 'Explore My Work', href: '#work' }}
-        secondaryAction={{ label: 'More About Me', href: '#about' }}
-        status={PROFILE.availability}
-        nav={navItems}
-        avatars={AVATARS}
-        sketch={{ src: '/images/henry-sketch.webm', width: 1280, height: 720 }}
-        stamp={{ src: '/images/anugrah-stamp.svg', width: 768, height: 512 }}
-      />
+    <MotionConfig reducedMotion="user">
+      <LazyMotion features={domMax}>
+        <a
+          href="#me"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[2px] focus:bg-[#1f1b16] focus:px-4 focus:py-2 focus:text-xs focus:font-bold focus:text-[#f1ebe1]"
+        >
+          Skip to main content
+        </a>
 
-      <MotionConfig reducedMotion="user">
-        <LazyMotion features={domMax}>
-          <FloatingNav
-            visible={showFloatingNav}
-            items={navItems}
-            activeKey={activeKey}
+        <FloatingNav
+          visible={showFloatingNav}
+          items={navItems}
+          activeKey={activeKey}
+        />
+
+        <main>
+          <Henry
+            greeting="Hi, I'm Anugrah."
+            label="WHO AM I"
+            headline={
+              <>
+                I build <MarkerHighlight>intelligent systems</MarkerHighlight>
+                <br />
+                and AI-powered experiences.
+              </>
+            }
+            description="I'm Anugrah, an AI & Machine Learning engineer focused on Generative AI, intelligent applications, and full-stack development. I enjoy turning complex technical ideas into practical systems."
+            primaryAction={{ label: 'Explore My Work', href: '#work' }}
+            secondaryAction={{ label: 'More About Me', href: '#about' }}
+            status={PROFILE.availability}
+            nav={navItems}
+            avatars={AVATARS}
+            sketch={{ src: '/images/henry-sketch.webm', width: 1280, height: 720 }}
+            stamp={{ src: '/images/anugrah-stamp.svg', width: 768, height: 512 }}
           />
 
           <div className="editorial-paper">
@@ -155,9 +162,9 @@ export function App() {
             <StackSection />
             <ContactSection />
           </div>
-        </LazyMotion>
-      </MotionConfig>
-    </>
+        </main>
+      </LazyMotion>
+    </MotionConfig>
   )
 }
 

@@ -18,10 +18,18 @@
 portfolio/
 ├── public/
 │   ├── icons/
+│   │   └── favicon.svg
 │   ├── images/
+│   │   ├── anugrah-stamp.svg
+│   │   ├── henry-avatar-1.webp
+│   │   ├── henry-avatar-2.webp
+│   │   ├── henry-avatar-3.webp
+│   │   └── henry-sketch.webm
+│   ├── robots.txt
+│   └── sitemap.xml
+├── project-context/
 │   └── references/
 │       └── henry-design.png
-├── project-context/
 ├── references/
 └── src/
     ├── assets/

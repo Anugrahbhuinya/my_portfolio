@@ -23,7 +23,7 @@ export function FloatingNav({ visible, items, activeKey }: FloatingNavProps) {
           <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 text-xs min-[420px]:text-sm sm:gap-4 sm:text-[15px]">
             <a
               href="#me"
-              className="whitespace-nowrap font-bold tracking-tight text-[#1f1b16] hover:opacity-80"
+              className="whitespace-nowrap font-bold tracking-tight text-[#1f1b16] hover:opacity-80 focus-visible:outline focus-visible:outline-[1.5px] focus-visible:outline-offset-2 focus-visible:outline-[#1f1b16]"
             >
               <span className="min-[420px]:hidden">Anugrah.</span>
               <span className="hidden min-[420px]:inline">Hi, I&apos;m Anugrah.</span>
@@ -39,7 +39,7 @@ export function FloatingNav({ visible, items, activeKey }: FloatingNavProps) {
                       <a
                         href={item.href}
                         aria-current={isActive ? 'page' : undefined}
-                        className="relative inline-block py-2 text-[#1f1b16] transition-opacity hover:opacity-80"
+                        className="relative inline-block py-2 text-[#1f1b16] transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-[1.5px] focus-visible:outline-offset-2 focus-visible:outline-[#1f1b16]"
                       >
                         {item.label}
                         <span className="ml-1 hidden text-[0.78em] text-[#4b433a] sm:inline">

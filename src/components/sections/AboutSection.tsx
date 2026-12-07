@@ -39,7 +39,7 @@ export function AboutSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.65, ease: EASE_OUT }}
-            className="rounded-[3px] border border-[#1f1b16]/15 bg-[#faf6ee] p-6 sm:p-8 shadow-[0_12px_28px_-22px_rgba(60,40,20,0.4)]"
+            className="min-w-0 rounded-[3px] border border-[#1f1b16]/15 bg-[#faf6ee] p-5 sm:p-8 shadow-[0_12px_28px_-22px_rgba(60,40,20,0.4)]"
           >
             <div className="flex items-center justify-between gap-4 border-b border-[#cbc1b2]/70 pb-4">
               <span className="text-xs uppercase tracking-[0.08em] text-[#a27b54]">
@@ -89,7 +89,7 @@ export function AboutSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.65, delay: 0.08, ease: EASE_OUT }}
-            className="rounded-[3px] border border-[#1f1b16]/15 bg-[#faf6ee] p-6 sm:p-8 shadow-[0_12px_28px_-22px_rgba(60,40,20,0.4)]"
+            className="min-w-0 rounded-[3px] border border-[#1f1b16]/15 bg-[#faf6ee] p-5 sm:p-8 shadow-[0_12px_28px_-22px_rgba(60,40,20,0.4)]"
           >
             <div className="flex items-center justify-between gap-4 border-b border-[#cbc1b2]/70 pb-4">
               <span className="text-xs uppercase tracking-[0.08em] text-[#a27b54]">

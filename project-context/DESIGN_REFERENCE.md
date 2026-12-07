@@ -6,7 +6,7 @@
 - **Catalog URL:** `https://21st.dev/@clevision/components/henry`
 - **Official Install Command:** `npx shadcn@latest add "https://21st.dev/r/clevision/henry"`
 - **Installed Location:** `src/components/ui/henry.tsx`
-- **Visual Reference Screenshot:** `public/references/henry-design.png`
+- **Visual Reference Screenshot:** `project-context/references/henry-design.png`
 
 ## Visual & Interaction Characteristics
 - Warm cream paper background (`#f1ebe1`) with layered SVG fractal-noise paper grain
